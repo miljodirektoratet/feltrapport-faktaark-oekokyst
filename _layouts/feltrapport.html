@@ -1,0 +1,24 @@
+---
+layout: default
+---
+
+{% capture pdf_path %}/assets/pdf/feltrapporter/{{ page.kode }}.pdf{% endcapture %}
+
+<h1>{{ page.title }}{% if page.aar %}, {{ page.aar }}{% endif %}</h1>
+
+<p>
+  Feltrapport for "{{ page.title }}" i ØKOKYST{% if page.aar %} fra overvåkingsåret {{ page.aar }}{% endif %}.
+</p>
+
+{{ content }}
+
+<a href="{{ pdf_path | relative_url }}"
+   class="btn fs-5 mb-4 mb-md-0"
+   target="_blank"
+   rel="noopener">
+  Åpne feltrapporten i ny fane
+</a>
+
+<embed class="pdf-viewer"
+       src="{{ pdf_path | relative_url }}#view=FitH"
+       type="application/pdf">

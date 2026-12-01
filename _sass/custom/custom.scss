@@ -1,0 +1,26 @@
+.pdf-viewer {
+  display: block;
+  width: 100%;
+  height: 90vh;
+  border: none;
+}
+
+.mdir-footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mdir-footer img {
+  display: block;
+  width: 45px;
+  height: auto;
+}
+
+.btn:focus,
+.btn:focus-visible,
+.btn:active {
+  outline: 3px solid $sjogronn-lys !important;
+  outline-offset: 2px;
+  box-shadow: none !important;
+}
