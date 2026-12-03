@@ -1,6 +1,7 @@
 theme: just-the-docs
 title: ØKOKYST
 description: Faktaark for delprogrammene i ØKOKYST og feltrapporter fra siste gjennomførte overvåkingsår.
+feltrapport_aar: 2026
 color_scheme: miljo
 exclude:
   - README.md

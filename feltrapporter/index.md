@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Feltrapporter
-description: Feltrapporter fra siste gjennomførte overvåkingsår i ØKOKYST.
+description: Feltrapporter fra siste gjennomførte overvåkingsår ({{site.feltrapport_aar}}) i ØKOKYST.
 nav_order: 3
 permalink: /feltrapporter/
 has_children: true
