@@ -21,9 +21,9 @@ Alt kan gjøres i nettleseren.
    - Faktaark: `assets/pdf/faktaark/`
    - Feltrapporter: `assets/pdf/feltrapporter/`
 
-   Velg **Add file** > **Upload files**. Gi filen et kort navn uten mellomrom og æøå, for eksempel `skagerrak.pdf`. Velg **Create a new branch for this commit and start a pull request**.
+   Velg **Add file** > **Upload files**. Gi filen et kort navn uten mellomrom og æøå, for eksempel `skagerrak.pdf`. Velg **Create a new branch for this commit and start a pull request**. Hvis du bare skal oppdatere pdf-ene, legg inn filer med samme navn som de gamle.
 
-2. **Lag en `.md`-fil** i samme branch, i mappen `faktaark/` eller `feltrapporter/`, med **Add file** > **Create new file**. Filen skal bare inneholde dette:
+2. **Hvis det er første gang et område får en fil - Lag en `.md`-fil** i samme branch, i mappen `faktaark/` eller `feltrapporter/`, med **Add file** > **Create new file**. Filen skal bare inneholde dette:
 
    Faktaark, f.eks. `faktaark/skagerrak.md`:
    ```yaml
@@ -36,13 +36,13 @@ Alt kan gjøres i nettleseren.
    ---
    ```
 
-   Feltrapport, f.eks. `feltrapporter/skagerrak-2025.md`:
+   Feltrapport, f.eks. `feltrapporter/skagerrak.md`:
    ```yaml
    ---
    layout: feltrapport
    title: Skagerrak
    parent: Feltrapporter
-   kode: skagerrak-2025
+   kode: skagerrak
    nav_order: 1
    ---
    ```
@@ -55,12 +55,14 @@ Alt kan gjøres i nettleseren.
 
    Tekst som skrives under siste `---` vises over PDF-en.
 
-4. Hvis du legger inn feltrapporter for et nytt overvåkingsår: I samme branch, åpne _config.yml og endre variabelen for år:
+   Dropp dette steget hvis du bare oppdaterer pdf-er og de beholder samme filnavn.
+
+3. **Hvis du legger inn feltrapporter for et nytt overvåkingsår:** I samme branch, åpne _config.yml og endre variabelen for år:
 `feltrapport_aar: 2026`
 Året vises automatisk på forsiden, på oversikten over feltrapporter og på feltrapportsidene.
 
 
-3. **Merge** pull requesten. Nettsiden oppdateres etter noen minutter. Dokumentet vises automatisk på forsiden, på seksjonssiden og i menyen.
+4. **Merge** pull requesten. Nettsiden oppdateres etter noen minutter. Dokumentet vises automatisk på forsiden, på seksjonssiden og i menyen.
 
 
 ## Oversikt over repoet
