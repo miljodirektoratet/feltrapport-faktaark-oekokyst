@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Feltrapporter
-description: Feltrapporter fra siste gjennomførte overvåkingsår.
+description: Feltrapporter fra siste gjennomførte overvåkingsår
 nav_order: 3
 permalink: /feltrapporter/
 has_children: true
