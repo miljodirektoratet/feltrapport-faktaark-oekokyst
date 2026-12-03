@@ -43,7 +43,6 @@ Alt kan gjøres i nettleseren.
    title: Skagerrak
    parent: Feltrapporter
    kode: skagerrak-2025
-   aar: 2025
    nav_order: 1
    ---
    ```
@@ -52,10 +51,14 @@ Alt kan gjøres i nettleseren.
    - **title**: Navnet som vises på nettsiden.
    - **parent**: `Faktaark` eller `Feltrapporter`. Må være skrevet helt likt.
    - **kode**: Navnet på PDF-filen, uten `.pdf`. Store og små bokstaver må stemme.
-   - **aar** (kun feltrapporter, valgfri): Overvåkingsåret. Vises etter tittelen.
    - **nav_order**: Rekkefølgen dokumentet vises i.
 
    Tekst som skrives under siste `---` vises over PDF-en.
+
+4. Hvis du legger inn feltrapporter for et nytt overvåkingsår: I samme branch, åpne _config.yml og endre variabelen for år:
+`feltrapport_aar: 2026`
+Året vises automatisk på forsiden, på oversikten over feltrapporter og på feltrapportsidene.
+
 
 3. **Merge** pull requesten. Nettsiden oppdateres etter noen minutter. Dokumentet vises automatisk på forsiden, på seksjonssiden og i menyen.
 
