@@ -3,7 +3,7 @@ Faktaark for delprogrammene i ØKOKYST og feltrapporter fra siste gjennomførte 
 
 **Nettside:** https://miljodirektoratet.github.io/feltrapport-faktaark-oekokyst/
 
-Nettsiden er bygget med [Jekyll](https://jekyllrb.com/) og temaet [Just the Docs](https://just-the-docs.com/), på samme måte som [faktaark-tilstandsregnskap](https://github.com/miljodirektoratet/faktaark-tilstandsregnskap). Den oppdateres automatisk hver gang noe merges til `main`.
+Nettsiden er bygget med [Jekyll](https://jekyllrb.com/) og temaet [Just the Docs](https://just-the-docs.com/). Temaet er tilgjengelig under [MIT-lisensen](https://github.com/just-the-docs/just-the-docs/blob/main/LICENSE.txt). Nettsiden oppdateres automatisk hver gang noe merges til `main`.
 
 Nettsiden har to typer dokumenter:
 
