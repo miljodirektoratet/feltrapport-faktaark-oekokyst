@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Feltrapporter
-description: Feltrapporter fra siste gjennomførte overvåkingsår ({{site.feltrapport_aar}}) i ØKOKYST.
+description: Feltrapporter fra siste gjennomførte overvåkingsår.
 nav_order: 3
 permalink: /feltrapporter/
 has_children: true
@@ -12,7 +12,7 @@ has_toc: false
 # Feltrapporter
 {: .fs-9 }
 
-{{ page.description }}
+{{ page.description }} ({{site.feltrapport_aar}}) i ØKOKYST.
 {: .fs-6 .fw-300 }
 
 {% assign dokumenter = site.pages
