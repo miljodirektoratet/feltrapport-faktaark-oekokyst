@@ -7,7 +7,7 @@ nav_order: 1
 # ØKOKYST
 {: .fs-9 }
 
-Faktaark for delprogrammene i ØKOKYST og feltrapporter fra siste gjennomførte overvåkingsår ({{site.feltrapport_aar}}.
+Faktaark for delprogrammene i ØKOKYST og feltrapporter fra siste gjennomførte overvåkingsår ({{site.feltrapport_aar}}).
 {: .fs-6 .fw-300 }
 
 [Vis på GitHub](https://github.com/miljodirektoratet/feltrapport-faktaark-oekokyst){: .btn .fs-5 .mb-4 .mb-md-0 }
