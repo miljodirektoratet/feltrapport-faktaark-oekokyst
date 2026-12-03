@@ -62,7 +62,7 @@ Alt kan gjøres i nettleseren.
 Året vises automatisk på forsiden, på oversikten over feltrapporter og på feltrapportsidene.
 
 
-4. **Merge** pull requesten. Nettsiden oppdateres etter noen minutter. Dokumentet vises automatisk på forsiden, på seksjonssiden og i menyen.
+4. **Merge** pull requesten. Nettsiden oppdateres etter noen minutter. Dokumentet får automatisk link på forsiden, på seksjonssiden og i menyen.
 
 
 ## Oversikt over repoet
